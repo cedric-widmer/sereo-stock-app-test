@@ -1,0 +1,8 @@
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.8rem;
+}
